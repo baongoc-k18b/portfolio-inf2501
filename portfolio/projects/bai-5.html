@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 5: AI Tạo sinh Hỗ trợ Sáng tạo Nội dung (Chương 5) | Portfolio INF2501</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">BN</div>
+        <div class="brand-text">
+          <span class="brand-name">Nguyễn Thị Bảo Ngọc</span>
+          <span class="brand-sub">Portfolio INF2501 • K18B Thiết kế đồ họa</span>
+        </div>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="../index.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="../projects.html" class="nav-link active">Dự án ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../projects.html"><strong>Tổng quan 06 Bài tập</strong><span>Danh mục đầy đủ các sản phẩm học phần</span></a></li>
+              <li><a href="bai-1.html"><strong>Bài 1 (Chương 1 • 1.4)</strong><span>Thao tác cơ bản với tệp tin và thư mục</span></a></li>
+              <li><a href="bai-2.html"><strong>Bài 2 (Chương 2 • 2.4)</strong><span>Tìm kiếm và đánh giá thông tin học thuật</span></a></li>
+              <li><a href="bai-3.html"><strong>Bài 3 (Chương 3 • 3.4)</strong><span>Viết Prompt hiệu quả cho tác vụ học tập</span></a></li>
+              <li><a href="bai-4.html"><strong>Bài 4 (Chương 4 • 4.4)</strong><span>Công cụ hợp tác trực tuyến cho dự án nhóm</span></a></li>
+              <li><a href="bai-5.html" class="active"><strong>Bài 5 (Chương 5 • 5.4)</strong><span>Sử dụng AI tạo sinh hỗ trợ sáng tạo nội dung</span></a></li>
+              <li><a href="bai-6.html"><strong>Bài 6 (Chương 6 • 6.4)</strong><span>Sử dụng AI có trách nhiệm trong học tập</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="../conclusion.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button">☾ Tối</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a> <span>/</span> <a href="../projects.html">Dự án</a> <span>/</span> <span>Bài tập 5</span>
+      </div>
+      <span class="eyebrow">Chương 5: Sáng tạo nội dung số • Mục 5.4</span>
+      <h1>Bài tập 5: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h1>
+      <p class="lead">
+        Trưng bày bộ sản phẩm nội dung số hoàn thiện (Poster triển lãm nghệ thuật và bài viết truyền thông) cho sự kiện “Sắc màu Di sản trong Kỷ nguyên Số — Triển lãm Đồ họa K18B”, kết hợp AI tạo sinh với quá trình biên tập và dàn trang thủ công.
+      </p>
+    </div>
+  </section>
+
+  <main class="article-content">
+    <div class="container">
+      <section class="content-block">
+        <h2>a) Mục tiêu bài tập</h2>
+        <p>
+          Bài tập 5 (mục 5.4) là điểm giao thoa quan trọng nhất giữa kiến thức học phần công nghệ số và chuyên ngành <strong>Thiết kế đồ họa</strong>. Mục tiêu của bài tập là giúp sinh viên biết cách ứng dụng trí tuệ nhân tạo tạo sinh (Generative AI) như một công cụ đồng sáng tạo (co-creation tool) để tạo ra một sản phẩm nội dung số hoàn thiện có giá trị thẩm mỹ, đồng thời giữ vai trò chủ thể quyết định về ý tưởng, cấu trúc thị giác, ngôn ngữ chữ (Typography) và thông điệp truyền thông.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>b) Tóm tắt quá trình thực hiện</h2>
+        <ol>
+          <li><strong>Bước 1 – Xây dựng ý tưởng chủ đạo (Concept):</strong> Kế thừa kết quả nghiên cứu Prompt ở Bài tập 3, lựa chọn chủ đề <em>“Sắc màu Di sản trong Kỷ nguyên Số”</em> — kết nối vẻ đẹp truyền thống của họa tiết hoa sen và chim phượng tranh dân gian Đông Hồ với ngôn ngữ hình học hiện đại trường phái Bauhaus.</li>
+          <li><strong>Bước 2 – Tạo tranh minh họa nền bằng AI tạo sinh:</strong> Sử dụng câu lệnh mô tả chi tiết về bố cục 3:4, bảng màu (đỏ son <code>#C85A32</code>, xanh chàm <code>#1B263B</code>, vàng kim <code>#D9A441</code>, nền giấy dó ấm) và <strong>ràng buộc không chèn chữ</strong> để tránh lỗi biến dạng dấu tiếng Việt của AI.</li>
+          <li><strong>Bước 3 – Hậu kỳ &amp; Thiết kế Typography thủ công:</strong> Tự xử lý lớp băng tiêu đề (header/footer bands), phân cấp thị giác (visual hierarchy), chọn phông chữ tiếng Việt chuẩn dấu, căn chỉnh khoảng trắng (whitespace) và đường viền ánh kim để hoàn thiện bản Poster trưng bày chuẩn độ phân giải cao.</li>
+          <li><strong>Bước 4 – Biên tập bài viết truyền thông đi kèm:</strong> Sử dụng Google Gemini gợi ý cấu trúc bài giới thiệu triển lãm, sau đó tự biên tập lại toàn bộ câu chữ theo giọng văn trang trọng, đậm chất nghệ thuật của sinh viên Trường ĐHSP Nghệ thuật Trung ương.</li>
+        </ol>
+        <div class="callout">
+          <strong>Công bố minh bạch AI &amp; Khó khăn khắc phục:</strong>
+          Công cụ AI đã sử dụng: <strong>Công cụ tạo ảnh AI tạo sinh (Imagen / Gemini Image)</strong> cho lớp tranh minh họa nền và <strong>Google Gemini</strong> để gợi ý khung bài truyền thông. Khó khăn lớn nhất là các bản ảnh AI sinh ra ban đầu thường bị rối chi tiết ở vùng biên khiến chữ tiêu đề khó đọc; tôi đã khắc phục bằng cách chỉ định vùng khoảng trống phía trên/dưới trong Prompt và thiết kế hai dải nền xanh chàm bán trong suốt ở bước hậu kỳ để bảo đảm độ tương phản chữ đạt chuẩn WCAG.
+        </div>
+      </section>
+
+      <section class="content-block">
+        <h2>c) Sản phẩm cuối cùng: Poster Triển lãm &amp; Bài viết Truyền thông</h2>
+
+        <div class="grid-2" style="align-items: start;">
+          <figure style="margin-top: 0;">
+            <img src="../assets/images/bai5-poster-disan.png" alt="Poster hoàn thiện Sắc màu Di sản trong Kỷ nguyên Số — Triển lãm Đồ họa K18B" />
+            <figcaption>Hình 5.1. Poster hoàn thiện “Sắc màu Di sản trong Kỷ nguyên Số” (Tranh nền hỗ trợ bởi AI tạo sinh; Typography &amp; bố cục hoàn thiện bởi Nguyễn Thị Bảo Ngọc).</figcaption>
+          </figure>
+
+          <div>
+            <h3>Bài viết truyền thông sự kiện (Sản phẩm văn bản đi kèm)</h3>
+            <div class="callout callout-teal" style="margin-top: 10px;">
+              <strong>[THÔNG CÁO TRIỂN LÃM] SẮC MÀU DI SẢN TRONG KỶ NGUYÊN SỐ — KHI TRUYỀN THỐNG ĐỐI THOẠI CÙNG CÔNG NGHỆ</strong>
+            </div>
+            <p>
+              Trong dòng chảy mạnh mẽ của kỷ nguyên số, di sản mỹ thuật dân gian Việt Nam không hề đứng yên trong quá khứ mà đang tìm thấy sức sống mới thông qua góc nhìn sáng tạo của thế hệ nhà thiết kế trẻ. Với tinh thần ấy, tập thể sinh viên lớp <strong>K18B — Khoa Thiết kế đồ họa, Trường Đại học Sư phạm Nghệ thuật Trung ương</strong> trân trọng giới thiệu triển lãm chuyên đề <em>“Sắc màu Di sản trong Kỷ nguyên Số”</em>.
+            </p>
+            <p>
+              Lấy cảm hứng từ tinh hoa tranh khắc gỗ Đông Hồ với hình tượng hoa sen thanh khiết và chim phượng hoàng cách điệu, các tác phẩm tại triển lãm được tái cấu trúc bằng ngôn ngữ hình học hiện đại và sự hỗ trợ có kiểm soát của công cụ thiết kế số. Triển lãm không chỉ tôn vinh vẻ đẹp bản sắc dân tộc mà còn khẳng định vai trò làm chủ của người nghệ sĩ trẻ trong việc biến công nghệ và trí tuệ nhân tạo thành cánh tay nối dài của cảm xúc thẩm mỹ.
+            </p>
+            <ul>
+              <li><strong>Thời gian:</strong> Tháng 12/2026</li>
+              <li><strong>Địa điểm:</strong> Nhà triển lãm — Trường ĐHSP Nghệ thuật Trung ương (NUAE)</li>
+              <li><strong>Đơn vị thực hiện:</strong> Sinh viên Lớp K18B, Ngành Thiết kế đồ họa</li>
+            </ul>
+            <p style="margin-top: 16px;">
+              <a href="../assets/images/bai5-poster-disan.png" download="20261217_INF2501_PosterDiSan_v2.0.png" class="btn btn-primary">Tải ảnh Poster độ phân giải cao (PNG) ↓</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="page-nav">
+        <a href="bai-4.html" class="btn btn-outline">← Bài trước: Bài 4</a>
+        <a href="../projects.html" class="btn btn-outline">Về trang Dự án</a>
+        <a href="bai-6.html" class="btn btn-primary">Bài tiếp theo: Bài 6 →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Portfolio Học phần INF2501</h3>
+          <p><strong>Sinh viên thực hiện:</strong> Nguyễn Thị Bảo Ngọc — <strong>MSV:</strong> 2654030083</p>
+          <p><strong>Lớp:</strong> K18B — Ngành Thiết kế đồ họa • Trường Đại học Sư phạm Nghệ thuật Trung ương</p>
+          <p><strong>Học phần:</strong> Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501) • <strong>GVHD:</strong> Vũ Việt Hoàng</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Giới thiệu</a>
+          <a href="../projects.html">Dự án (06 Bài tập)</a>
+          <a href="../conclusion.html">Tổng kết</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Nguyễn Thị Bảo Ngọc • Khoa Giáo dục Đại cương — NUAE</span>
+        <span>Xuất bản công khai phục vụ đánh giá học phần INF2501</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

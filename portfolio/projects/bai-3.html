@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 3: Viết Prompt Hiệu quả (Chương 3) | Portfolio INF2501 — Nguyễn Thị Bảo Ngọc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">BN</div>
+        <div class="brand-text">
+          <span class="brand-name">Nguyễn Thị Bảo Ngọc</span>
+          <span class="brand-sub">Portfolio INF2501 • K18B Thiết kế đồ họa</span>
+        </div>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="../index.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="../projects.html" class="nav-link active">Dự án ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../projects.html"><strong>Tổng quan 06 Bài tập</strong><span>Danh mục đầy đủ các sản phẩm học phần</span></a></li>
+              <li><a href="bai-1.html"><strong>Bài 1 (Chương 1 • 1.4)</strong><span>Thao tác cơ bản với tệp tin và thư mục</span></a></li>
+              <li><a href="bai-2.html"><strong>Bài 2 (Chương 2 • 2.4)</strong><span>Tìm kiếm và đánh giá thông tin học thuật</span></a></li>
+              <li><a href="bai-3.html" class="active"><strong>Bài 3 (Chương 3 • 3.4)</strong><span>Viết Prompt hiệu quả cho tác vụ học tập</span></a></li>
+              <li><a href="bai-4.html"><strong>Bài 4 (Chương 4 • 4.4)</strong><span>Công cụ hợp tác trực tuyến cho dự án nhóm</span></a></li>
+              <li><a href="bai-5.html"><strong>Bài 5 (Chương 5 • 5.4)</strong><span>Sử dụng AI tạo sinh hỗ trợ sáng tạo nội dung</span></a></li>
+              <li><a href="bai-6.html"><strong>Bài 6 (Chương 6 • 6.4)</strong><span>Sử dụng AI có trách nhiệm trong học tập</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="../conclusion.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button">☾ Tối</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a> <span>/</span> <a href="../projects.html">Dự án</a> <span>/</span> <span>Bài tập 3</span>
+      </div>
+      <span class="eyebrow">Chương 3: Tổng quan về trí tuệ nhân tạo • Mục 3.4</span>
+      <h1>Bài tập 3: Viết Prompt hiệu quả cho các tác vụ học tập</h1>
+      <p class="lead">
+        Thực nghiệm, đối chiếu và phân tích sự cải thiện chất lượng đầu ra của mô hình ngôn ngữ lớn (LLM) khi nâng cấp từ Prompt sơ khai sang Prompt có cấu trúc học thuật rõ ràng.
+      </p>
+    </div>
+  </section>
+
+  <main class="article-content">
+    <div class="container">
+      <section class="content-block">
+        <h2>a) Mục tiêu bài tập</h2>
+        <p>
+          Bài tập 3 (mục 3.4) rèn luyện kỹ năng giao tiếp và điều hướng mô hình trí tuệ nhân tạo tạo sinh (Prompt Engineering) phục vụ các tác vụ học tập đại học. Sinh viên cần hiểu rõ nguyên lý hoạt động của LLM, nhận diện hạn chế của câu lệnh mơ hồ và biết cách áp dụng mô hình cấu trúc 5 thành phần (<strong>Vai trò – Ngữ cảnh – Nhiệm vụ – Ràng buộc – Định dạng đầu ra</strong>) để thu được kết quả có chiều sâu chuyên môn, đồng thời giữ thái độ kiểm chứng phản biện.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>b) Tóm tắt quá trình thực hiện</h2>
+        <ol>
+          <li><strong>Bước 1 – Chọn tác vụ học tập thực tế:</strong> Lựa chọn 02 tác vụ sát với ngành Thiết kế đồ họa gồm: (1) <em>Lập đề cương ôn tập môn Lịch sử Nghệ thuật chữ (Typography)</em> và (2) <em>Xây dựng đề xuất bảng màu &amp; ý tưởng thị giác cho triển lãm đồ họa sinh viên</em>.</li>
+          <li><strong>Bước 2 – Thử nghiệm Prompt ban đầu (Zero-shot sơ khai):</strong> Gửi câu lệnh ngắn, thiếu ngữ cảnh trên Google Gemini và ghi nhận những hạn chế trong phản hồi (lan man, thiếu hệ thống, không sát trình độ sinh viên nghệ thuật).</li>
+          <li><strong>Bước 3 – Cải tiến Prompt theo cấu trúc 5 thành phần:</strong> Bổ sung rõ vai trò chuyên gia, đối tượng người học (sinh viên lớp K18B Thiết kế đồ họa), phạm vi nội dung, ràng buộc không bịa đặt trích dẫn và định dạng bảng biểu.</li>
+          <li><strong>Bước 4 – So sánh và đánh giá phản biện:</strong> Đối chiếu song song đầu ra trước và sau cải tiến theo 4 tiêu chí: tính chính xác chuyên môn, tính cấu trúc, khả năng ứng dụng và độ ngắn gọn.</li>
+        </ol>
+        <div class="callout">
+          <strong>Công cụ AI đã sử dụng &amp; Mục đích:</strong> Sử dụng <strong>Google Gemini</strong> để chạy thử nghiệm đối chứng giữa Prompt ban đầu và Prompt cải tiến. <em>Khó khăn gặp phải:</em> Ở lần thử đầu tiên với tác vụ đề xuất tài liệu Typography, AI liệt kê một số tên sách không khớp năm xuất bản. <em>Cách khắc phục:</em> Thêm ràng buộc tường minh <em>“Chỉ nêu các tác giả/trường phái kinh điển đã được kiểm chứng, không tự tạo số trang hoặc đường link giả”</em> và đối chiếu lại qua Google Scholar.
+        </div>
+      </section>
+
+      <section class="content-block">
+        <h2>c) Sản phẩm cuối cùng: So sánh Prompt Ban đầu và Prompt Cải tiến</h2>
+
+        <h3>Tình huống 1: Lập đề cương nghiên cứu Lịch sử Nghệ thuật chữ (Typography)</h3>
+        <div class="compare-grid">
+          <div class="compare-card bad">
+            <span class="card-badge" style="background:#fde8e8;color:#9b1c1c;">Prompt ban đầu (Chưa tối ưu)</span>
+            <p><code>“Hãy viết cho tôi về lịch sử Typography.”</code></p>
+            <h4>Đặc điểm kết quả đầu ra từ AI:</h4>
+            <ul>
+              <li>Trả về một đoạn văn dài dàn trải hơn 1.000 chữ, liệt kê chung chung từ chữ tượng hình Ai Cập đến thời hiện đại.</li>
+              <li>Không có cấu trúc bảng mốc thời gian, không phân tích đặc điểm cấu tạo con chữ (serif, sans-serif, lưới Bauhaus).</li>
+              <li>Không gắn với bài học thiết kế ứng dụng của sinh viên Thiết kế đồ họa.</li>
+            </ul>
+          </div>
+
+          <div class="compare-card good">
+            <span class="card-badge">Prompt cải tiến (Cấu trúc 5 thành phần)</span>
+            <p><code>“[Vai trò] Đóng vai giảng viên chuyên ngành Thiết kế đồ họa. [Ngữ cảnh] Tôi là sinh viên lớp K18B đang chuẩn bị bài thuyết trình 15 phút về Lịch sử Typography. [Nhiệm vụ] Hãy lập đề cương hệ thống 4 giai đoạn tiêu biểu (Chữ in Gutenberg, Cổ điển/Hiện đại thế kỷ XVIII, Trường phái Bauhaus &amp; Swiss Style, Typography kỹ thuật số). [Định dạng] Trình bày dạng bảng gồm 4 cột: Giai đoạn, Đặc điểm hình thái chữ, Tác giả/Kiểu chữ tiêu biểu, Ứng dụng hiện nay. [Ràng buộc] Văn phong học thuật tiếng Việt, súc tích dưới 450 từ, không tự tạo trích dẫn giả.”</code></p>
+            <h4>Đặc điểm kết quả đầu ra từ AI:</h4>
+            <ul>
+              <li>Trình bày ngay bảng 4 cột rõ ràng: phân biệt sắc nét <em>Blackletter</em>, <em>Didone/Bodoni</em>, <em>Helvetica/Bauhaus</em> và <em>Variable Fonts</em>.</li>
+              <li>Đúng trọng tâm bài thuyết trình 15 phút, dễ chuyển hóa trực tiếp thành slide học thuật.</li>
+              <li>Độ chính xác thuật ngữ chuyên ngành cao, không lan man.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Tình huống 2: Gợi ý định hướng thị giác cho Triển lãm Đồ họa K18B</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tiêu chí so sánh</th>
+                <th>Prompt ban đầu</th>
+                <th>Prompt cải tiến</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Câu lệnh sử dụng</strong></td>
+                <td><em>“Gợi ý ý tưởng làm poster triển lãm mỹ thuật sinh viên.”</em></td>
+                <td><em>“Đóng vai Giám đốc nghệ thuật. Tôi cần 03 hướng ý tưởng (Concept) cho poster triển lãm sinh viên Thiết kế đồ họa K18B chủ đề ‘Di sản Việt Nam trong kỷ nguyên số’. Mỗi hướng nêu: Hình tượng trung tâm, Bảng màu (kèm mã HEX), Gợi ý kết hợp font chữ và Thông điệp chính. Trình bày dạng bảng ngắn gọn.”</em></td>
+              </tr>
+              <tr>
+                <td><strong>Chất lượng kết quả</strong></td>
+                <td>Ý tưởng sáo mòn (bảng vẽ, cọ màu, hình tròn đa sắc), thiếu bản sắc văn hóa và không có thông số màu.</td>
+                <td>Đề xuất cụ thể 3 hướng độc đáo (trong đó có hướng kết hợp họa tiết Đông Hồ với hình học Bauhaus kèm mã màu Đỏ son <code>#C85A32</code>, Chàm <code>#1B263B</code>, Vàng kim <code>#D9A441</code>) — được dùng trực tiếp làm tiền đề cho <strong>Bài tập 5</strong>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="interactive-box">
+          <h3>Tiện ích tương tác: Khung xây dựng Prompt học thuật 5 thành phần</h3>
+          <p style="margin-bottom: 10px; font-size: 0.9rem;">Tùy chỉnh các trường bên dưới để tạo nhanh câu lệnh chuẩn hóa cho tác vụ học tập:</p>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="pbRole">1. Vai trò (Role)</label>
+              <input type="text" id="pbRole" value="Giảng viên chuyên ngành Thiết kế đồ họa" />
+            </div>
+            <div class="form-field">
+              <label for="pbContext">2. Ngữ cảnh (Context)</label>
+              <input type="text" id="pbContext" value="Sinh viên lớp K18B, Trường ĐHSP Nghệ thuật Trung ương" />
+            </div>
+            <div class="form-field">
+              <label for="pbTask">3. Nhiệm vụ (Task)</label>
+              <input type="text" id="pbTask" value="Phân tích nguyên lý lưới bố cục (Grid System) trong thiết kế tạp chí" />
+            </div>
+            <div class="form-field">
+              <label for="pbFormat">4. Định dạng đầu ra (Format)</label>
+              <input type="text" id="pbFormat" value="Bảng so sánh 3 loại lưới kèm ví dụ ứng dụng thực tế" />
+            </div>
+          </div>
+          <pre><code id="pbOutput"></code></pre>
+        </div>
+      </section>
+
+      <div class="page-nav">
+        <a href="bai-2.html" class="btn btn-outline">← Bài trước: Bài 2</a>
+        <a href="../projects.html" class="btn btn-outline">Về trang Dự án</a>
+        <a href="bai-4.html" class="btn btn-primary">Bài tiếp theo: Bài 4 →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Portfolio Học phần INF2501</h3>
+          <p><strong>Sinh viên thực hiện:</strong> Nguyễn Thị Bảo Ngọc — <strong>MSV:</strong> 2654030083</p>
+          <p><strong>Lớp:</strong> K18B — Ngành Thiết kế đồ họa • Trường Đại học Sư phạm Nghệ thuật Trung ương</p>
+          <p><strong>Học phần:</strong> Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501) • <strong>GVHD:</strong> Vũ Việt Hoàng</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Giới thiệu</a>
+          <a href="../projects.html">Dự án (06 Bài tập)</a>
+          <a href="../conclusion.html">Tổng kết</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Nguyễn Thị Bảo Ngọc • Khoa Giáo dục Đại cương — NUAE</span>
+        <span>Xuất bản công khai phục vụ đánh giá học phần INF2501</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

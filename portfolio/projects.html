@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dự án (06 Bài tập) | Portfolio INF2501 — Nguyễn Thị Bảo Ngọc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">BN</div>
+        <div class="brand-text">
+          <span class="brand-name">Nguyễn Thị Bảo Ngọc</span>
+          <span class="brand-sub">Portfolio INF2501 • K18B Thiết kế đồ họa</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="projects.html" class="nav-link active">Dự án ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="projects.html" class="active"><strong>Tổng quan 06 Bài tập</strong><span>Danh mục đầy đủ các sản phẩm học phần</span></a></li>
+              <li><a href="projects/bai-1.html"><strong>Bài 1 (Chương 1 • 1.4)</strong><span>Thao tác cơ bản với tệp tin và thư mục</span></a></li>
+              <li><a href="projects/bai-2.html"><strong>Bài 2 (Chương 2 • 2.4)</strong><span>Tìm kiếm và đánh giá thông tin học thuật</span></a></li>
+              <li><a href="projects/bai-3.html"><strong>Bài 3 (Chương 3 • 3.4)</strong><span>Viết Prompt hiệu quả cho tác vụ học tập</span></a></li>
+              <li><a href="projects/bai-4.html"><strong>Bài 4 (Chương 4 • 4.4)</strong><span>Công cụ hợp tác trực tuyến cho dự án nhóm</span></a></li>
+              <li><a href="projects/bai-5.html"><strong>Bài 5 (Chương 5 • 5.4)</strong><span>Sử dụng AI tạo sinh hỗ trợ sáng tạo nội dung</span></a></li>
+              <li><a href="projects/bai-6.html"><strong>Bài 6 (Chương 6 • 6.4)</strong><span>Sử dụng AI có trách nhiệm trong học tập</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="conclusion.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button">☾ Tối</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Trang chủ</a> <span>/</span> <span>Dự án (Projects)</span>
+      </div>
+      <h1>Danh mục 06 Bài tập Thành phần (Chương 1 – Chương 6)</h1>
+      <p class="lead">
+        Trang tổng quan hệ thống hóa toàn bộ 06 bài tập thực hành đã thực hiện trong học phần <em>Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501)</em>. Mỗi bài tập được biên tập thành một trang độc lập, trình bày rõ mục tiêu, quy trình thực hiện, sản phẩm cuối cùng và đánh giá phản biện.
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="filter-buttons" role="group" aria-label="Lọc bài tập theo nhóm kỹ năng">
+          <button class="filter-btn active" data-filter="all" type="button">Tất cả (06)</button>
+          <button class="filter-btn" data-filter="nen-tang" type="button">Nền tảng số (Bài 1, 2)</button>
+          <button class="filter-btn" data-filter="hop-tac" type="button">Hợp tác trực tuyến (Bài 4)</button>
+          <button class="filter-btn" data-filter="ai" type="button">Ứng dụng &amp; Đạo đức AI (Bài 3, 5, 6)</button>
+        </div>
+        <input type="search" id="projectSearch" class="search-input" placeholder="Tìm kiếm bài tập, công cụ..." aria-label="Tìm kiếm bài tập" />
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-project-card data-category="nen-tang">
+          <span class="card-badge">Chương 1 • Mục 1.4</span>
+          <h3>Bài 1: Thao tác cơ bản với tệp tin và thư mục</h3>
+          <p>
+            Xây dựng cấu trúc cây thư mục tối ưu theo học kỳ và chuyên ngành Thiết kế đồ họa, kết hợp quy tắc đặt tên tệp chuẩn hóa và chiến lược sao lưu 3-2-1.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Quản lý tệp tin</span>
+            <span class="tag">Naming Convention</span>
+          </div>
+          <p style="margin-top: 18px; margin-bottom: 0;">
+            <a href="projects/bai-1.html" class="btn btn-outline">Xem chi tiết Bài 1 →</a>
+          </p>
+        </article>
+
+        <article class="card" data-project-card data-category="nen-tang">
+          <span class="card-badge">Chương 2 • Mục 2.4</span>
+          <h3>Bài 2: Tìm kiếm và đánh giá thông tin học thuật</h3>
+          <p>
+            Thực hành truy vấn học thuật bằng toán tử tìm kiếm nâng cao trên Google Scholar và thẩm định 05 nguồn tài liệu chuyên sâu theo bộ tiêu chí CRAAP.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Google Scholar</span>
+            <span class="tag">Tiêu chí CRAAP</span>
+          </div>
+          <p style="margin-top: 18px; margin-bottom: 0;">
+            <a href="projects/bai-2.html" class="btn btn-outline">Xem chi tiết Bài 2 →</a>
+          </p>
+        </article>
+
+        <article class="card" data-project-card data-category="ai">
+          <span class="card-badge">Chương 3 • Mục 3.4</span>
+          <h3>Bài 3: Viết Prompt hiệu quả cho các tác vụ học tập</h3>
+          <p>
+            Phân tích đối chiếu giữa Prompt ban đầu và Prompt cải tiến theo cấu trúc 5 thành phần, kèm đánh giá chất lượng đầu ra của AI cho tác vụ học tập chuyên ngành.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">So sánh đầu ra</span>
+          </div>
+          <p style="margin-top: 18px; margin-bottom: 0;">
+            <a href="projects/bai-3.html" class="btn btn-outline">Xem chi tiết Bài 3 →</a>
+          </p>
+        </article>
+
+        <article class="card" data-project-card data-category="hop-tac">
+          <span class="card-badge">Chương 4 • Mục 4.4</span>
+          <h3>Bài 4: Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h3>
+          <p>
+            Triển khai bảng quản lý Kanban trên Trello tích hợp Google Workspace và Figma cho dự án truyền thông <em>Tuần lễ Nghệ thuật Sinh viên NUAE</em>.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Trello Kanban</span>
+            <span class="tag">Google Workspace</span>
+          </div>
+          <p style="margin-top: 18px; margin-bottom: 0;">
+            <a href="projects/bai-4.html" class="btn btn-outline">Xem chi tiết Bài 4 →</a>
+          </p>
+        </article>
+
+        <article class="card" data-project-card data-category="ai">
+          <span class="card-badge">Chương 5 • Mục 5.4</span>
+          <h3>Bài 5: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h3>
+          <p>
+            Trưng bày sản phẩm Poster triển lãm <em>“Sắc màu Di sản trong Kỷ nguyên Số”</em> và bài truyền thông hoàn thiện kết hợp AI tạo sinh với thiết kế typography thủ công.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Generative AI</span>
+            <span class="tag">Poster Thiết kế</span>
+          </div>
+          <p style="margin-top: 18px; margin-bottom: 0;">
+            <a href="projects/bai-5.html" class="btn btn-outline">Xem chi tiết Bài 5 →</a>
+          </p>
+        </article>
+
+        <article class="card" data-project-card data-category="ai">
+          <span class="card-badge">Chương 6 • Mục 6.4</span>
+          <h3>Bài 6: Sử dụng AI có trách nhiệm trong học tập &amp; nghiên cứu</h3>
+          <p>
+            Xây dựng Bộ 07 Nguyên tắc cá nhân về sử dụng AI có trách nhiệm và bảng tự kiểm tra liêm chính học thuật dành riêng cho sinh viên Thiết kế đồ họa.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Liêm chính học thuật</span>
+            <span class="tag">Bản quyền số</span>
+          </div>
+          <p style="margin-top: 18px; margin-bottom: 0;">
+            <a href="projects/bai-6.html" class="btn btn-outline">Xem chi tiết Bài 6 →</a>
+          </p>
+        </article>
+      </div>
+
+      <div class="page-nav">
+        <a href="index.html" class="btn btn-outline">← Quay lại Giới thiệu</a>
+        <a href="projects/bai-1.html" class="btn btn-primary">Bắt đầu xem từ Bài 1 →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Portfolio Học phần INF2501</h3>
+          <p><strong>Sinh viên thực hiện:</strong> Nguyễn Thị Bảo Ngọc — <strong>MSV:</strong> 2654030083</p>
+          <p><strong>Lớp:</strong> K18B — Ngành Thiết kế đồ họa • Trường Đại học Sư phạm Nghệ thuật Trung ương</p>
+          <p><strong>Học phần:</strong> Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501) • <strong>GVHD:</strong> Vũ Việt Hoàng</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Giới thiệu</a>
+          <a href="projects.html">Dự án (06 Bài tập)</a>
+          <a href="conclusion.html">Tổng kết</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Nguyễn Thị Bảo Ngọc • Khoa Giáo dục Đại cương — NUAE</span>
+        <span>Xuất bản công khai phục vụ đánh giá học phần INF2501</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

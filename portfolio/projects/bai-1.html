@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 1: Tệp tin và Thư mục (Chương 1) | Portfolio INF2501 — Nguyễn Thị Bảo Ngọc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">BN</div>
+        <div class="brand-text">
+          <span class="brand-name">Nguyễn Thị Bảo Ngọc</span>
+          <span class="brand-sub">Portfolio INF2501 • K18B Thiết kế đồ họa</span>
+        </div>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="../index.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="../projects.html" class="nav-link active">Dự án ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../projects.html"><strong>Tổng quan 06 Bài tập</strong><span>Danh mục đầy đủ các sản phẩm học phần</span></a></li>
+              <li><a href="bai-1.html" class="active"><strong>Bài 1 (Chương 1 • 1.4)</strong><span>Thao tác cơ bản với tệp tin và thư mục</span></a></li>
+              <li><a href="bai-2.html"><strong>Bài 2 (Chương 2 • 2.4)</strong><span>Tìm kiếm và đánh giá thông tin học thuật</span></a></li>
+              <li><a href="bai-3.html"><strong>Bài 3 (Chương 3 • 3.4)</strong><span>Viết Prompt hiệu quả cho tác vụ học tập</span></a></li>
+              <li><a href="bai-4.html"><strong>Bài 4 (Chương 4 • 4.4)</strong><span>Công cụ hợp tác trực tuyến cho dự án nhóm</span></a></li>
+              <li><a href="bai-5.html"><strong>Bài 5 (Chương 5 • 5.4)</strong><span>Sử dụng AI tạo sinh hỗ trợ sáng tạo nội dung</span></a></li>
+              <li><a href="bai-6.html"><strong>Bài 6 (Chương 6 • 6.4)</strong><span>Sử dụng AI có trách nhiệm trong học tập</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="../conclusion.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button">☾ Tối</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a> <span>/</span> <a href="../projects.html">Dự án</a> <span>/</span> <span>Bài tập 1</span>
+      </div>
+      <span class="eyebrow">Chương 1: Máy tính và các thiết bị ngoại vi • Mục 1.4</span>
+      <h1>Bài tập 1: Thao tác cơ bản với tệp tin và thư mục</h1>
+      <p class="lead">
+        Thiết kế cấu trúc cây thư mục tối ưu, chuẩn hóa quy tắc đặt tên tệp (File Naming Convention) và chiến lược sao lưu dữ liệu phục vụ đặc thù học tập của sinh viên ngành Thiết kế đồ họa.
+      </p>
+    </div>
+  </section>
+
+  <main class="article-content">
+    <div class="container">
+      <section class="content-block">
+        <h2>a) Mục tiêu bài tập</h2>
+        <p>
+          Bài tập 1 (mục 1.4) nhằm đánh giá khả năng tổ chức, phân loại và quản trị hệ thống tệp tin, thư mục một cách khoa học trên máy tính cá nhân và không gian lưu trữ đám mây. Đối với sinh viên chuyên ngành <strong>Thiết kế đồ họa</strong> — người thường xuyên làm việc với hàng trăm tệp nguồn có dung lượng lớn (<code>.ai</code>, <code>.psd</code>, <code>.indd</code>, phông chữ, ảnh RAW và bản xuất in ấn) — kỹ năng quản lý tệp tin là nền tảng trực tiếp quyết định hiệu suất làm việc và khả năng kiểm soát phiên bản.
+        </p>
+        <ul>
+          <li><strong>Về kiến thức:</strong> Hiểu rõ cấu trúc phân cấp cây thư mục, phần mở rộng tệp (file extensions), sự khác biệt giữa tệp làm việc (working files) và tệp xuất bản (export files), cũng như nguyên tắc sao lưu dữ liệu an toàn 3-2-1.</li>
+          <li><strong>Về kỹ năng:</strong> Thiết lập được hệ thống thư mục logic, áp dụng nhất quán quy tắc đặt tên tệp không dấu, không chứa ký tự đặc biệt gây lỗi liên kết khi chia sẻ đa nền tảng (Windows/macOS/Web).</li>
+        </ul>
+      </section>
+
+      <section class="content-block">
+        <h2>b) Tóm tắt quá trình thực hiện</h2>
+        <ol>
+          <li><strong>Bước 1 – Khảo sát thực trạng lưu trữ cá nhân:</strong> Rà soát toàn bộ tệp học tập đang lưu rải rác tại <code>Desktop</code> và <code>Downloads</code>; nhận diện các bất cập phổ biến như đặt tên cảm tính (<em>“poster_cuoi_cung_thiet_su.psd”</em>), trộn lẫn ảnh tư liệu với tệp xuất bản và thiếu bản sao dự phòng.</li>
+          <li><strong>Bước 2 – Thiết kế cấu trúc cây thư mục 3 tầng:</strong> Phân tách rõ khối học phần đại cương (<code>01_HocPhan_DaiCuong</code>), khối học phần chuyên ngành Thiết kế đồ họa (<code>02_HocPhan_ChuyenNganh_TKDH</code>) và kho lưu trữ dài hạn (<code>03_LuuTru_DuPhong_Archive</code>). Trong mỗi dự án đồ họa đều chia cố định 3 thư mục con: <code>01_Raw_Assets</code>, <code>02_Working_Files</code>, <code>03_Export_Final</code>.</li>
+          <li><strong>Bước 3 – Chuẩn hóa quy tắc đặt tên tệp:</strong> Xây dựng công thức chuẩn <code>YYYYMMDD_MaMon_TenDuAn_vX.Y.ext</code> để hệ điều hành tự động sắp xếp theo trình tự thời gian và phiên bản.</li>
+          <li><strong>Bước 4 – Thiết lập đồng bộ và kiểm thử:</strong> Triển khai cây thư mục thực tế trên máy tính cá nhân, đồng bộ bản sao lên Google Drive và lưu bản dự phòng trên ổ cứng di động theo nguyên tắc 3-2-1.</li>
+        </ol>
+
+        <div class="callout">
+          <strong>Công cụ sử dụng &amp; Khó khăn khắc phục:</strong> Sử dụng trình quản lý tệp hệ điều hành (File Explorer / Finder), Google Drive để đồng bộ đám mây và Python/Matplotlib để sơ đồ hóa cấu trúc minh họa. <em>Không sử dụng AI để tạo nội dung bài tập này; chỉ tham khảo quy chuẩn đặt tên tệp trong quản trị tài sản số (Digital Asset Management).</em> Khó khăn ban đầu là các tệp thiết kế cũ có tên tiếng Việt có dấu bị lỗi mã hóa đường dẫn khi nén gửi qua hệ thống web; tôi đã khắc phục bằng cách chuẩn hóa sang chữ không dấu viết liền theo kiểu <em>PascalCase</em> hoặc ngăn cách bởi dấu gạch dưới (<code>_</code>).
+        </div>
+      </section>
+
+      <section class="content-block">
+        <h2>c) Sản phẩm cuối cùng</h2>
+
+        <figure>
+          <img src="../assets/images/bai1-folder-tree.png" alt="Sơ đồ cấu trúc thư mục tối ưu và quy tắc đặt tên tệp của sinh viên Nguyễn Thị Bảo Ngọc" />
+          <figcaption>Hình 1.1. Cấu trúc cây thư mục tối ưu và quy tắc đặt tên tệp chuẩn cho sinh viên ngành Thiết kế đồ họa.</figcaption>
+        </figure>
+
+        <h3>Cấu trúc thư mục chi tiết (dạng văn bản chuẩn)</h3>
+<pre><code>NUAE_2654030083_NguyenThiBaoNgoc/
+├── 01_HocPhan_DaiCuong/
+│   └── INF2501_CongNgheSo_AI/
+│       ├── 01_TaiLieu_GiaoTrinh/
+│       ├── 02_BaiTap_ThucHanh/
+│       │   ├── Bai1_QuanLyTepTin/
+│       │   ├── Bai2_TimKiemHocThuat/
+│       │   ├── Bai3_KyThuatPrompt/
+│       │   ├── Bai4_HopTacTrucTuyen/
+│       │   ├── Bai5_SangTaoNoiDungAI/
+│       │   └── Bai6_LiemChinhAI/
+│       └── 03_Portfolio_CuoiKy/
+├── 02_HocPhan_ChuyenNganh_TKDH/
+│   ├── 01_Raw_Assets/        (Ảnh chụp gốc, phông chữ, vector tư liệu)
+│   ├── 02_Working_Files/     (Tệp thiết kế gốc: .ai, .psd, .fig)
+│   └── 03_Export_Final/      (Bản xuất in ấn CMYK .pdf, bản web RGB .png)
+└── 03_LuuTru_DuPhong_Archive/</code></pre>
+
+        <h3>Bảng quy ước đặt tên tệp và minh họa thực tế</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Thành phần</th>
+                <th>Quy chuẩn</th>
+                <th>Ý nghĩa quản trị</th>
+                <th>Ví dụ áp dụng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>YYYYMMDD</code></td>
+                <td>8 chữ số (Năm-Tháng-Ngày)</td>
+                <td>Giúp hệ thống sắp xếp tự động theo thứ tự thời gian chính xác</td>
+                <td><code>20261215</code></td>
+              </tr>
+              <tr>
+                <td><code>MaMon</code></td>
+                <td>Mã học phần viết hoa</td>
+                <td>Nhận diện ngay tệp thuộc học phần nào khi tìm kiếm toàn cục</td>
+                <td><code>INF2501</code></td>
+              </tr>
+              <tr>
+                <td><code>TenDuAn</code></td>
+                <td>Tiếng Việt không dấu, không khoảng trắng</td>
+                <td>Tránh lỗi ký tự (<code>%20</code>, lỗi font) khi đẩy lên web/GitHub</td>
+                <td><code>PosterDiSan</code></td>
+              </tr>
+              <tr>
+                <td><code>vX.Y</code></td>
+                <td>Số phiên bản (X: bản chính, Y: bản sửa nhỏ)</td>
+                <td>Theo dõi lịch sử chỉnh sửa, tránh ghi đè dữ liệu quan trọng</td>
+                <td><code>v2.0</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="interactive-box">
+          <h3>Tiện ích tương tác: Trình tạo tên tệp chuẩn tự động</h3>
+          <p style="margin-bottom: 10px; font-size: 0.9rem;">Thử nhập thông tin dự án bên dưới để kiểm tra quy tắc đặt tên tệp đã thiết lập:</p>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="fnDate">Ngày thực hiện</label>
+              <input type="date" id="fnDate" value="2026-12-17" />
+            </div>
+            <div class="form-field">
+              <label for="fnCourse">Mã học phần</label>
+              <input type="text" id="fnCourse" value="INF2501" />
+            </div>
+            <div class="form-field">
+              <label for="fnProject">Tên dự án (có thể gõ tiếng Việt)</label>
+              <input type="text" id="fnProject" value="Poster Trien Lam Di San" />
+            </div>
+            <div class="form-field">
+              <label for="fnVersion">Phiên bản</label>
+              <select id="fnVersion">
+                <option value="v1.0">v1.0 (Bản nháp đầu)</option>
+                <option value="v1.1">v1.1 (Chỉnh sửa nhỏ)</option>
+                <option value="v2.0" selected>v2.0 (Bản hoàn thiện)</option>
+                <option value="FINAL">FINAL (Bản nộp/in ấn)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="fnExt">Định dạng tệp</label>
+              <select id="fnExt">
+                <option value=".png">.png (Hình ảnh web)</option>
+                <option value=".pdf">.pdf (Bản in/Báo cáo)</option>
+                <option value=".ai">.ai (Adobe Illustrator)</option>
+                <option value=".psd">.psd (Adobe Photoshop)</option>
+                <option value=".docx">.docx (Văn bản Word)</option>
+              </select>
+            </div>
+          </div>
+          <div class="output-preview">Tên tệp chuẩn đề xuất: <strong id="fnPreview"></strong></div>
+        </div>
+      </section>
+
+      <div class="page-nav">
+        <a href="../projects.html" class="btn btn-outline">← Quay lại trang Dự án</a>
+        <a href="bai-2.html" class="btn btn-primary">Bài tiếp theo: Bài 2 →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Portfolio Học phần INF2501</h3>
+          <p><strong>Sinh viên thực hiện:</strong> Nguyễn Thị Bảo Ngọc — <strong>MSV:</strong> 2654030083</p>
+          <p><strong>Lớp:</strong> K18B — Ngành Thiết kế đồ họa • Trường Đại học Sư phạm Nghệ thuật Trung ương</p>
+          <p><strong>Học phần:</strong> Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501) • <strong>GVHD:</strong> Vũ Việt Hoàng</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Giới thiệu</a>
+          <a href="../projects.html">Dự án (06 Bài tập)</a>
+          <a href="../conclusion.html">Tổng kết</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Nguyễn Thị Bảo Ngọc • Khoa Giáo dục Đại cương — NUAE</span>
+        <span>Xuất bản công khai phục vụ đánh giá học phần INF2501</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

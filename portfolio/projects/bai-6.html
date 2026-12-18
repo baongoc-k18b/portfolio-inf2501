@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 6: Sử dụng AI có Trách nhiệm (Chương 6) | Portfolio INF2501 — Nguyễn Thị Bảo Ngọc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">BN</div>
+        <div class="brand-text">
+          <span class="brand-name">Nguyễn Thị Bảo Ngọc</span>
+          <span class="brand-sub">Portfolio INF2501 • K18B Thiết kế đồ họa</span>
+        </div>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="../index.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="../projects.html" class="nav-link active">Dự án ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../projects.html"><strong>Tổng quan 06 Bài tập</strong><span>Danh mục đầy đủ các sản phẩm học phần</span></a></li>
+              <li><a href="bai-1.html"><strong>Bài 1 (Chương 1 • 1.4)</strong><span>Thao tác cơ bản với tệp tin và thư mục</span></a></li>
+              <li><a href="bai-2.html"><strong>Bài 2 (Chương 2 • 2.4)</strong><span>Tìm kiếm và đánh giá thông tin học thuật</span></a></li>
+              <li><a href="bai-3.html"><strong>Bài 3 (Chương 3 • 3.4)</strong><span>Viết Prompt hiệu quả cho tác vụ học tập</span></a></li>
+              <li><a href="bai-4.html"><strong>Bài 4 (Chương 4 • 4.4)</strong><span>Công cụ hợp tác trực tuyến cho dự án nhóm</span></a></li>
+              <li><a href="bai-5.html"><strong>Bài 5 (Chương 5 • 5.4)</strong><span>Sử dụng AI tạo sinh hỗ trợ sáng tạo nội dung</span></a></li>
+              <li><a href="bai-6.html" class="active"><strong>Bài 6 (Chương 6 • 6.4)</strong><span>Sử dụng AI có trách nhiệm trong học tập</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="../conclusion.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button">☾ Tối</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a> <span>/</span> <a href="../projects.html">Dự án</a> <span>/</span> <span>Bài tập 6</span>
+      </div>
+      <span class="eyebrow">Chương 6: An toàn và liêm chính học thuật trong môi trường số • Mục 6.4</span>
+      <h1>Bài tập 6: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h1>
+      <p class="lead">
+        Xây dựng Bộ 07 Nguyên tắc cá nhân về sử dụng trí tuệ nhân tạo có trách nhiệm dựa trên các khuyến nghị của UNESCO, WIPO và đặc thù đạo đức nghề nghiệp ngành Thiết kế đồ họa.
+      </p>
+    </div>
+  </section>
+
+  <main class="article-content">
+    <div class="container">
+      <section class="content-block">
+        <h2>a) Mục tiêu bài tập</h2>
+        <p>
+          Bài tập 6 (mục 6.4) nhằm hình thành nhận thức đúng đắn và bản lĩnh đạo đức số cho sinh viên khi tiếp cận các hệ thống trí tuệ nhân tạo. Trong lĩnh vực nghệ thuật và Thiết kế đồ họa, ranh giới giữa học hỏi sáng tạo và xâm phạm quyền tác giả, sao chép phong cách nghệ sĩ hay lạm dụng AI làm mất đi năng lực tư duy độc lập là thách thức hết sức nhạy cảm. Bài tập yêu cầu tổng hợp các nghiên cứu uy tín để ban hành một <strong>Bộ nguyên tắc cá nhân</strong> có tính khả thi cao, áp dụng trực tiếp vào quá trình học tập và nghiên cứu suốt bậc đại học.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>b) Tóm tắt quá trình thực hiện</h2>
+        <ol>
+          <li><strong>Bước 1 – Khảo cứu cơ sở lý luận từ Bài tập 2:</strong> Nghiên cứu kỹ 03 tài liệu nền tảng đã thẩm định đạt điểm tuyệt đối CRAAP (25/25): <em>Hướng dẫn về AI tạo sinh trong giáo dục và nghiên cứu</em> (UNESCO, 2023), <em>Hướng dẫn đăng ký bản quyền tác phẩm có yếu tố AI</em> (U.S. Copyright Office, 2023) và <em>Báo cáo Sở hữu trí tuệ trong kỷ nguyên AI</em> (WIPO, 2024).</li>
+          <li><strong>Bước 2 – Đối chiếu với đặc thù ngành Thiết kế đồ họa:</strong> Nhận diện 04 nhóm rủi ro chính đối với sinh viên mỹ thuật ứng dụng: (1) Đạo văn văn bản; (2) Sao chép phong cách của họa sĩ đương đại; (3) Lỗi thông tin sai lệch (hallucination); và (4) Rò rỉ dữ liệu cá nhân/khách hàng.</li>
+          <li><strong>Bước 3 – Hệ thống hóa thành Bộ 07 Nguyên tắc cá nhân:</strong> Soạn thảo 07 nguyên tắc ngắn gọn, có hành vi cam kết cụ thể, đồng thời thiết kế biểu đồ tóm tắt trực quan và bảng tự kiểm tra tương tác (Self-check) để áp dụng trước mỗi lần nộp bài.</li>
+        </ol>
+        <div class="callout">
+          <strong>Công cụ sử dụng &amp; Khó khăn khắc phục:</strong> Sử dụng nguồn tài liệu học thuật từ UNESCO, WIPO, U.S. Copyright Office; trực quan hóa sơ đồ bằng Python/Matplotlib. <em>Toàn bộ nội dung cam kết và lập luận đạo đức do sinh viên tự soạn thảo nhằm bảo đảm tính chân thực và trách nhiệm cá nhân.</em> Khó khăn gặp phải là các văn bản pháp lý quốc tế về bản quyền AI vẫn đang cập nhật liên tục; tôi khắc phục bằng cách tập trung vào những nguyên lý cốt lõi mang tính bền vững (minh bạch nguồn, tôn trọng quyền tác giả và con người làm chủ sáng tạo).
+        </div>
+      </section>
+
+      <section class="content-block">
+        <h2>c) Sản phẩm cuối cùng: Bộ 07 Nguyên tắc Cá nhân về Sử dụng AI có Trách nhiệm</h2>
+
+        <figure>
+          <img src="../assets/images/bai6-ai-principles.png" alt="Sơ đồ Bộ 07 Nguyên tắc cá nhân về sử dụng AI có trách nhiệm của sinh viên Nguyễn Thị Bảo Ngọc" />
+          <figcaption>Hình 6.1. Bộ 07 Nguyên tắc cá nhân về sử dụng trí tuệ nhân tạo có trách nhiệm trong học tập và Thiết kế đồ họa.</figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Nguyên tắc cốt lõi</th>
+                <th>Hành vi cam kết áp dụng trong học tập &amp; thiết kế</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>01</strong></td>
+                <td>Minh bạch &amp; Trích dẫn đầy đủ</td>
+                <td>Luôn công khai tên công cụ AI, phạm vi hỗ trợ và mức độ chỉnh sửa của bản thân trong mọi bài tiểu luận, đồ án môn học và sản phẩm Portfolio.</td>
+              </tr>
+              <tr>
+                <td><strong>02</strong></td>
+                <td>Tuyệt đối không đạo văn học thuật</td>
+                <td>Không sao chép nguyên văn câu trả lời của AI để nộp như sản phẩm cá nhân; luôn đọc hiểu, phân tích lại bằng lập luận và văn phong riêng.</td>
+              </tr>
+              <tr>
+                <td><strong>03</strong></td>
+                <td>Kiểm chứng thông tin đa nguồn</td>
+                <td>Đối chiếu mọi số liệu lịch sử mỹ thuật, tên tác giả, trích dẫn khoa học do AI cung cấp với sách giáo trình và cơ sở dữ liệu uy tín (Google Scholar).</td>
+              </tr>
+              <tr>
+                <td><strong>04</strong></td>
+                <td>Tôn trọng bản quyền &amp; phong cách nghệ sĩ</td>
+                <td>Không nhập tên họa sĩ đương đại còn sống vào Prompt để sao chép phong cách thương mại của họ; ghi rõ nguồn mọi tư liệu tham khảo.</td>
+              </tr>
+              <tr>
+                <td><strong>05</strong></td>
+                <td>An toàn &amp; Bảo mật dữ liệu cá nhân</td>
+                <td>Tuyệt đối không đưa thông tin nhạy cảm (CCCD, địa chỉ nhà riêng, số tài khoản ngân hàng, tệp bảo mật của khách hàng/nhà trường) vào hệ thống AI công cộng.</td>
+              </tr>
+              <tr>
+                <td><strong>06</strong></td>
+                <td>Con người làm chủ tư duy sáng tạo</td>
+                <td>Xác định AI chỉ là trợ lý gợi ý ý tưởng và hỗ trợ kỹ thuật; mọi quyết định về bố cục, thông điệp nhân văn và giá trị thẩm mỹ phải do sinh viên thực hiện.</td>
+              </tr>
+              <tr>
+                <td><strong>07</strong></td>
+                <td>Trách nhiệm giải trình học thuật</td>
+                <td>Hiểu rõ từng chi tiết trong bài nộp và luôn sẵn sàng trình bày, vấn đáp trực tiếp trước giảng viên để chứng minh năng lực tự thực hiện.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="interactive-box">
+          <h3>Tiện ích tương tác: Bảng tự kiểm tra Liêm chính AI trước khi nộp bài</h3>
+          <p style="margin-bottom: 12px; font-size: 0.9rem;">Đánh dấu các tiêu chí bạn đã hoàn thành để kiểm tra mức độ tuân thủ nguyên tắc:</p>
+          <div style="display: grid; gap: 8px; margin-bottom: 14px;">
+            <label><input type="checkbox" class="ethics-check" checked /> Đã ghi rõ tên công cụ AI và mục đích sử dụng trong báo cáo/sản phẩm.</label>
+            <label><input type="checkbox" class="ethics-check" checked /> Đã tự biên tập, không sao chép nguyên văn nội dung AI tạo ra.</label>
+            <label><input type="checkbox" class="ethics-check" checked /> Đã kiểm chứng lại toàn bộ tài liệu trích dẫn và số liệu học thuật.</label>
+            <label><input type="checkbox" class="ethics-check" checked /> Không sử dụng hình ảnh/tư liệu vi phạm bản quyền hoặc thông tin cá nhân nhạy cảm.</label>
+            <label><input type="checkbox" class="ethics-check" checked /> Nắm vững toàn bộ nội dung bài làm và sẵn sàng giải trình vấn đáp.</label>
+          </div>
+          <div class="output-preview" id="ethicsResult"></div>
+        </div>
+      </section>
+
+      <div class="page-nav">
+        <a href="bai-5.html" class="btn btn-outline">← Bài trước: Bài 5</a>
+        <a href="../projects.html" class="btn btn-outline">Về trang Dự án</a>
+        <a href="../conclusion.html" class="btn btn-primary">Sang trang Tổng kết →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Portfolio Học phần INF2501</h3>
+          <p><strong>Sinh viên thực hiện:</strong> Nguyễn Thị Bảo Ngọc — <strong>MSV:</strong> 2654030083</p>
+          <p><strong>Lớp:</strong> K18B — Ngành Thiết kế đồ họa • Trường Đại học Sư phạm Nghệ thuật Trung ương</p>
+          <p><strong>Học phần:</strong> Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501) • <strong>GVHD:</strong> Vũ Việt Hoàng</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Giới thiệu</a>
+          <a href="../projects.html">Dự án (06 Bài tập)</a>
+          <a href="../conclusion.html">Tổng kết</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Nguyễn Thị Bảo Ngọc • Khoa Giáo dục Đại cương — NUAE</span>
+        <span>Xuất bản công khai phục vụ đánh giá học phần INF2501</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

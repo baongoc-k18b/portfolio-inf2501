@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 4: Công cụ Hợp tác Trực tuyến (Chương 4) | Portfolio INF2501 — Nguyễn Thị Bảo Ngọc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">BN</div>
+        <div class="brand-text">
+          <span class="brand-name">Nguyễn Thị Bảo Ngọc</span>
+          <span class="brand-sub">Portfolio INF2501 • K18B Thiết kế đồ họa</span>
+        </div>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="../index.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="../projects.html" class="nav-link active">Dự án ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../projects.html"><strong>Tổng quan 06 Bài tập</strong><span>Danh mục đầy đủ các sản phẩm học phần</span></a></li>
+              <li><a href="bai-1.html"><strong>Bài 1 (Chương 1 • 1.4)</strong><span>Thao tác cơ bản với tệp tin và thư mục</span></a></li>
+              <li><a href="bai-2.html"><strong>Bài 2 (Chương 2 • 2.4)</strong><span>Tìm kiếm và đánh giá thông tin học thuật</span></a></li>
+              <li><a href="bai-3.html"><strong>Bài 3 (Chương 3 • 3.4)</strong><span>Viết Prompt hiệu quả cho tác vụ học tập</span></a></li>
+              <li><a href="bai-4.html" class="active"><strong>Bài 4 (Chương 4 • 4.4)</strong><span>Công cụ hợp tác trực tuyến cho dự án nhóm</span></a></li>
+              <li><a href="bai-5.html"><strong>Bài 5 (Chương 5 • 5.4)</strong><span>Sử dụng AI tạo sinh hỗ trợ sáng tạo nội dung</span></a></li>
+              <li><a href="bai-6.html"><strong>Bài 6 (Chương 6 • 6.4)</strong><span>Sử dụng AI có trách nhiệm trong học tập</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="../conclusion.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button">☾ Tối</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a> <span>/</span> <a href="../projects.html">Dự án</a> <span>/</span> <span>Bài tập 4</span>
+      </div>
+      <span class="eyebrow">Chương 4: Giao tiếp và hợp tác trong môi trường số • Mục 4.4</span>
+      <h1>Bài tập 4: Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h1>
+      <p class="lead">
+        Tổ chức quy trình quản lý công việc, phân quyền lưu trữ đám mây và phối hợp thiết kế thời gian thực cho dự án nhóm “Thiết kế ấn phẩm truyền thông Tuần lễ Nghệ thuật Sinh viên NUAE”.
+      </p>
+    </div>
+  </section>
+
+  <main class="article-content">
+    <div class="container">
+      <section class="content-block">
+        <h2>a) Mục tiêu bài tập</h2>
+        <p>
+          Bài tập 4 (mục 4.4) rèn luyện năng lực giao tiếp và hợp tác hiệu quả trong môi trường số thông qua việc triển khai hệ sinh thái công cụ quản lý dự án nhóm trực tuyến. Trong ngành Thiết kế đồ họa, một dự án truyền thông hiếm khi do một cá nhân đơn lẻ thực hiện mà đòi hỏi sự phối hợp nhịp nhàng giữa người lên ý tưởng (Concept), người thiết kế đồ họa (Designer), người biên tập nội dung (Copywriter) và khâu kiểm duyệt in ấn.
+        </p>
+        <ul>
+          <li>Làm chủ phương pháp quản lý tiến độ trực quan theo bảng <strong>Kanban (Trello)</strong> với 4 trạng thái rõ ràng.</li>
+          <li>Phối hợp đồng bộ (synchronous) qua họp trực tuyến và bất đồng bộ (asynchronous) qua nhận xét trực tiếp trên tài liệu đám mây, kiểm soát phiên bản tệp thiết kế.</li>
+        </ul>
+      </section>
+
+      <section class="content-block">
+        <h2>b) Tóm tắt quá trình thực hiện</h2>
+        <ol>
+          <li><strong>Bước 1 – Thiết lập không gian làm việc chung (Workspace):</strong> Khởi tạo bảng dự án trên <strong>Trello</strong> (gồm 4 cột: <em>To Do – Doing – Review – Done</em>) và thư mục dùng chung trên <strong>Google Drive</strong> áp dụng đúng quy tắc đặt tên tệp đã xây dựng từ Bài tập 1.</li>
+          <li><strong>Bước 2 – Phân rã công việc (WBS) &amp; Giao trách nhiệm:</strong> Chia dự án <em>Tuần lễ Nghệ thuật Sinh viên NUAE</em> thành 10 thẻ công việc (cards), gắn nhãn phân loại (<code>#TưLiệu</code>, <code>#ThiếtKế</code>, <code>#NộiDung</code>, <code>#InẤn</code>), thời hạn hoàn thành (Deadline) và phân công rõ từng thành viên nhóm 03 lớp K18B.</li>
+          <li><strong>Bước 3 – Vận hành quy trình phối hợp trực tuyến:</strong> Tổ chức họp chốt ý tưởng qua <strong>Google Meet</strong> (lưu biên bản tự động trên Google Docs); thiết kế và góp ý trực tiếp từng điểm chạm (Comment Pin) trên <strong>Figma</strong> thay vì gửi ảnh rời rạc qua tin nhắn.</li>
+          <li><strong>Bước 4 – Theo dõi và nghiệm thu:</strong> Cập nhật trạng thái thẻ hằng ngày; chỉ chuyển thẻ sang cột <em>Done</em> khi có xác nhận rà soát chéo từ ít nhất 02 thành viên.</li>
+        </ol>
+
+        <div class="callout">
+          <strong>Công cụ sử dụng &amp; Khó khăn khắc phục:</strong> Hệ sinh thái <strong>Trello</strong>, <strong>Google Workspace (Drive, Docs, Sheets, Meet)</strong> và <strong>Figma</strong>. <em>Không sử dụng AI trong phần nội dung phân công; chỉ sử dụng biểu mẫu chuẩn hóa để quản trị dự án.</em> Khó khăn thực tế là một số thành viên ban đầu vẫn có thói quen gửi tệp chỉnh sửa qua nhóm chat khiến khó tìm lại bản mới nhất; nhóm đã thống nhất quy ước “một nguồn sự thật duy nhất” (Single Source of Truth): mọi tệp hợp lệ chỉ được tính khi đã cập nhật vào thẻ Trello và thư mục Google Drive chung.
+        </div>
+      </section>
+
+      <section class="content-block">
+        <h2>c) Sản phẩm cuối cùng: Minh chứng quản lý dự án &amp; Quy trình phối hợp</h2>
+
+        <figure>
+          <img src="../assets/images/bai4-kanban-board.png" alt="Minh họa bảng quản lý dự án Kanban trên Trello của Nhóm 03 lớp K18B" />
+          <figcaption>Hình 4.1. Bảng quản lý tiến độ Kanban (Trello) tích hợp hệ sinh thái Google Workspace &amp; Figma cho dự án nhóm K18B.</figcaption>
+        </figure>
+
+        <h3>Bảng phân công nhiệm vụ và quy chuẩn phối hợp trực tuyến</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Thành viên (Nhóm 03 – K18B)</th>
+                <th>Vai trò chính</th>
+                <th>Đầu mục công việc phụ trách</th>
+                <th>Công cụ &amp; Hình thức phối hợp</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Nguyễn Thị Bảo Ngọc</strong></td>
+                <td>Nhóm trưởng / Thiết kế chính</td>
+                <td>Khởi tạo Workspace, thiết kế Poster chính (A2), dựng Mockup trưng bày, tổng hợp sản phẩm.</td>
+                <td>Trello (Admin), Figma (Comment trực tiếp), Google Drive (Phân quyền).</td>
+              </tr>
+              <tr>
+                <td><strong>Trần Minh Anh</strong></td>
+                <td>Tư liệu &amp; Mỹ thuật</td>
+                <td>Thu thập ảnh tư liệu nghệ thuật, kiểm tra bản quyền ảnh/font, phối hợp bảng màu.</td>
+                <td>Google Drive (Thư mục <code>01_Raw_Assets</code>), Figma.</td>
+              </tr>
+              <tr>
+                <td><strong>Lê Thu Hà</strong></td>
+                <td>Biên tập nội dung</td>
+                <td>Soạn thảo bài viết truyền thông sự kiện, lập lịch đăng bài Fanpage, ghi biên bản họp.</td>
+                <td>Google Docs (chế độ Suggesting), Google Sheets.</td>
+              </tr>
+              <tr>
+                <td><strong>Phạm Hoàng Nam</strong></td>
+                <td>Kỹ thuật &amp; In ấn</td>
+                <td>Kiểm duyệt hệ màu CMYK, tràn lề (bleed 3mm), xuất file PDF in offset và kiểm thử hiển thị.</td>
+                <td>Trello (cột Review), Google Drive (<code>03_Export_Final</code>).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-teal">
+          <strong>Hiệu quả thực tiễn đạt được:</strong> Nhờ áp dụng đồng bộ quy trình hợp tác trực tuyến, thời gian rà soát bản thiết kế giảm khoảng 40% so với cách trao đổi qua tin nhắn rời rạc; 100% đầu mục hoàn thành đúng hạn và mọi thay đổi đều lưu lại lịch sử chỉnh sửa (Version History) minh bạch.
+        </div>
+      </section>
+
+      <div class="page-nav">
+        <a href="bai-3.html" class="btn btn-outline">← Bài trước: Bài 3</a>
+        <a href="../projects.html" class="btn btn-outline">Về trang Dự án</a>
+        <a href="bai-5.html" class="btn btn-primary">Bài tiếp theo: Bài 5 →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Portfolio Học phần INF2501</h3>
+          <p><strong>Sinh viên thực hiện:</strong> Nguyễn Thị Bảo Ngọc — <strong>MSV:</strong> 2654030083</p>
+          <p><strong>Lớp:</strong> K18B — Ngành Thiết kế đồ họa • Trường Đại học Sư phạm Nghệ thuật Trung ương</p>
+          <p><strong>Học phần:</strong> Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo (INF2501) • <strong>GVHD:</strong> Vũ Việt Hoàng</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Giới thiệu</a>
+          <a href="../projects.html">Dự án (06 Bài tập)</a>
+          <a href="../conclusion.html">Tổng kết</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Nguyễn Thị Bảo Ngọc • Khoa Giáo dục Đại cương — NUAE</span>
+        <span>Xuất bản công khai phục vụ đánh giá học phần INF2501</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
